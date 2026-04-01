@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/api.ts","./src/authcontext.tsx","./src/display.ts","./src/main.tsx","./src/usewintozosocket.ts","./src/vite-env.d.ts","./src/components/brandlogo.tsx","./src/pages/auth.tsx","./src/pages/chat.tsx","./src/pages/device.tsx","./src/pages/emojipick.tsx","./src/pages/themepick.tsx","./src/pages/welcome.tsx"],"version":"5.9.3"}

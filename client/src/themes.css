@@ -1,0 +1,128 @@
+/*
+ * Палитра от логотипа Wintozo:
+ * — глубокий синий фон: #0b1f3a … #1b4f72
+ * — кобальт / акцент: #1e6bb8, #2980b9, #3498db
+ * — подсветка «W» / пузырь: #85c1e9, #aed6f1
+ * — белый контраст: #ffffff
+ * Layout не меняется — только переменные.
+ */
+
+.theme-dark {
+  --bg0: #060d18;
+  --bg1: #0b1f3a;
+  --bg2: #123a5c;
+  --text: #eaf2ff;
+  --muted: #8eb4d4;
+  --accent1: #2980b9;
+  --accent2: #3498db;
+  --accent-glow: rgba(52, 152, 219, 0.42);
+  --border: rgba(174, 214, 241, 0.12);
+  --card: rgba(255, 255, 255, 0.06);
+  --shadow: 0 24px 80px rgba(7, 20, 40, 0.65);
+  --logo-ring: rgba(133, 193, 233, 0.35);
+}
+
+.theme-neon {
+  --bg0: #030b14;
+  --bg1: #061a2e;
+  --bg2: #0c2740;
+  --text: #e8f7ff;
+  --muted: #7ec8f0;
+  --accent1: #00b4ff;
+  --accent2: #3498db;
+  --accent-glow: rgba(0, 180, 255, 0.55);
+  --border: rgba(0, 212, 255, 0.4);
+  --card: rgba(52, 152, 219, 0.1);
+  --shadow: 0 24px 100px rgba(0, 180, 255, 0.28);
+  --logo-ring: rgba(0, 212, 255, 0.45);
+}
+
+.theme-pink {
+  --bg0: #fff5fb;
+  --bg1: #ffe8f2;
+  --bg2: #ffd6e8;
+  --text: #2d1a28;
+  --muted: #7a5a6e;
+  --accent1: #2980b9;
+  --accent2: #e84393;
+  --accent-glow: rgba(41, 128, 185, 0.28);
+  --border: rgba(41, 128, 185, 0.2);
+  --card: rgba(255, 255, 255, 0.82);
+  --shadow: 0 20px 60px rgba(41, 128, 185, 0.12);
+  --logo-ring: rgba(232, 67, 147, 0.25);
+}
+
+.theme-light {
+  --bg0: #e8f4fc;
+  --bg1: #d4e9f7;
+  --bg2: #bedef3;
+  --text: #0a1628;
+  --muted: #3d5a73;
+  --accent1: #1e6bb8;
+  --accent2: #2980b9;
+  --accent-glow: rgba(30, 107, 184, 0.32);
+  --border: rgba(11, 31, 58, 0.12);
+  --card: rgba(255, 255, 255, 0.92);
+  --shadow: 0 20px 50px rgba(11, 31, 58, 0.1);
+  --logo-ring: rgba(52, 152, 219, 0.2);
+}
+
+.theme-banana {
+  --bg0: #fffbeb;
+  --bg1: #fff3d6;
+  --bg2: #ffe8b0;
+  --text: #2a1f08;
+  --muted: #6b5a2a;
+  --accent1: #1b4f72;
+  --accent2: #2980b9;
+  --accent-glow: rgba(41, 128, 185, 0.35);
+  --border: rgba(27, 79, 114, 0.18);
+  --card: rgba(255, 255, 255, 0.78);
+  --shadow: 0 20px 50px rgba(27, 79, 114, 0.12);
+  --logo-ring: rgba(234, 179, 8, 0.35);
+}
+
+.theme-forest {
+  --bg0: #e8f5f0;
+  --bg1: #d4ebe3;
+  --bg2: #b8dccf;
+  --text: #06281f;
+  --muted: #1d5c4a;
+  --accent1: #117a65;
+  --accent2: #1e6bb8;
+  --accent-glow: rgba(30, 107, 184, 0.28);
+  --border: rgba(17, 122, 101, 0.22);
+  --card: rgba(255, 255, 255, 0.85);
+  --shadow: 0 20px 50px rgba(17, 90, 70, 0.12);
+  --logo-ring: rgba(52, 152, 219, 0.22);
+}
+
+.theme-acid {
+  --bg0: #020810;
+  --bg1: #051c28;
+  --bg2: #0a3045;
+  --text: #e0fbff;
+  --muted: #5eead4;
+  --accent1: #00f5ff;
+  --accent2: #3498db;
+  --accent-glow: rgba(0, 245, 255, 0.45);
+  --border: rgba(0, 245, 255, 0.35);
+  --card: rgba(52, 152, 219, 0.1);
+  --shadow: 0 24px 80px rgba(0, 200, 255, 0.2);
+  --logo-ring: rgba(0, 245, 255, 0.4);
+}
+
+.theme-white {
+  --bg0: #ffffff;
+  --bg1: #f0f7fc;
+  --bg2: #e2eef8;
+  --text: #0a1628;
+  --muted: #4a657f;
+  --accent1: #1e6bb8;
+  --accent2: #2980b9;
+  --accent-glow: rgba(41, 128, 185, 0.25);
+  --border: rgba(11, 31, 58, 0.08);
+  --card: #ffffff;
+  --shadow: 0 16px 40px rgba(11, 31, 58, 0.08);
+  --logo-ring: rgba(52, 152, 219, 0.18);
+}

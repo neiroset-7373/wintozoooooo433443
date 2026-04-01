@@ -1,0 +1,217 @@
+.brand-logo {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 22%;
+  object-fit: cover;
+  box-shadow: 0 12px 40px var(--logo-ring, var(--accent-glow));
+  border: 2px solid var(--border);
+}
+
+.brand-logo--sm {
+  border-radius: 18%;
+}
+.brand-logo--md {
+  border-radius: 20%;
+}
+.brand-logo--lg {
+  border-radius: 22%;
+}
+.brand-logo--xl {
+  border-radius: 24%;
+}
+
+.wz-brand-row {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.25rem;
+}
+
+.wz-page {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1.25rem;
+  background: radial-gradient(1200px 600px at 20% -10%, var(--accent-glow), transparent 55%),
+    radial-gradient(900px 500px at 100% 0%, rgba(52, 152, 219, 0.18), transparent 50%),
+    linear-gradient(165deg, var(--bg0), var(--bg1) 45%, var(--bg2));
+  color: var(--text);
+  transition: background 0.45s ease, color 0.35s ease;
+}
+
+.wz-card {
+  width: min(520px, 100%);
+  padding: 2rem 1.75rem;
+  border-radius: 22px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(14px);
+  animation: wzFade 0.55s ease;
+}
+
+@keyframes wzFade {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes wzSlide {
+  from {
+    opacity: 0;
+    transform: translateX(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.wz-title {
+  font-size: 1.75rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin: 0 0 0.5rem;
+  text-shadow: 0 0 28px var(--accent-glow);
+}
+
+.wz-sub {
+  margin: 0 0 1.5rem;
+  color: var(--muted);
+  font-size: 0.98rem;
+}
+
+.wz-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 52px;
+  padding: 0 1.35rem;
+  border-radius: 14px;
+  border: none;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 1rem;
+  color: #fff;
+  background: linear-gradient(135deg, var(--accent1), var(--accent2));
+  box-shadow: 0 12px 40px var(--accent-glow);
+  transition: transform 0.15s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+.wz-btn:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.06);
+}
+
+.wz-btn:active {
+  transform: translateY(0);
+}
+
+.wz-btn-ghost {
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--border);
+  box-shadow: none;
+}
+
+.wz-input {
+  width: 100%;
+  min-height: 52px;
+  padding: 0 1rem;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  background: rgba(0, 0, 0, 0.12);
+  color: var(--text);
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.theme-pink .wz-input,
+.theme-light .wz-input,
+.theme-banana .wz-input,
+.theme-forest .wz-input,
+.theme-white .wz-input {
+  background: rgba(255, 255, 255, 0.55);
+}
+
+.wz-input::placeholder {
+  color: var(--muted);
+}
+
+.wz-input:focus {
+  border-color: var(--accent1);
+  box-shadow: 0 0 0 3px var(--accent-glow);
+}
+
+.wz-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.wz-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 0.65rem;
+}
+
+.wz-chip {
+  padding: 0.85rem 0.75rem;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  background: rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  text-align: center;
+  font-weight: 700;
+  transition: transform 0.15s, border-color 0.2s, box-shadow 0.2s;
+}
+
+.theme-pink .wz-chip,
+.theme-light .wz-chip,
+.theme-banana .wz-chip,
+.theme-forest .wz-chip,
+.theme-white .wz-chip {
+  background: rgba(255, 255, 255, 0.45);
+}
+
+.wz-chip:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px var(--accent-glow);
+}
+
+.wz-chip-active {
+  border-color: var(--accent1);
+  box-shadow: 0 0 0 2px var(--accent-glow);
+}
+
+.wz-error {
+  color: #fb7185;
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+}
+
+.wz-spinner {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 3px solid var(--border);
+  border-top-color: var(--accent1);
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
